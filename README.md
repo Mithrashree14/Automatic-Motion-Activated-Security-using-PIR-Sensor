@@ -60,10 +60,30 @@ Step 7: Save Your Work
 
 
 # Code:
-
+int buttonState = 0;
+void setup()
+{
+  pinMode(2, INPUT);
+  pinMode(LED_BUILTIN, OUTPUT);
+}
+void loop()
+{
+  buttonState = digitalRead(2);
+  if (buttonState == HIGH)
+  {
+    digitalWrite(LED_BUILTIN, HIGH);
+  }
+  else
+  {
+    digitalWrite(LED_BUILTIN, LOW);
+  }
+  delay(10);
+}
 
 
 # Output:
+<img width="1919" height="1120" alt="image" src="https://github.com/user-attachments/assets/23cd0812-5ffd-469b-95d3-aa5063a264ac" />
+<img width="1054" height="742" alt="image" src="https://github.com/user-attachments/assets/7a3ca50c-35ac-431a-ac5b-64580e9570d3" />
 
 
 
